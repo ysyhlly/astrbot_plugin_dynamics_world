@@ -1,7 +1,7 @@
 {
-  "build_id": "067eb4f5cba7d675",
+  "build_id": "89e9bf922437e442",
   "files": {
-    "README.md": "f3a8f7b1ec77c42cda8398bcba37fbf1bfff4d3da41354f81e78924469d5c01a",
+    "README.md": "e0a06d2b046e547afba86ad23442688d782421bc4447aae2541b63637c9e9b9f",
     "__init__.py": "b45df8f00728b79ee85e757d8b7dea4d09bbecf463e9bd5f9787c73ee6b7c633",
     "_conf_schema.json": "49cb688a88a51fba1cde450557ee4a0f47c351a2df9d58491dea1f5c98c1e91a",
     "adapters/__init__.py": "4af3f34b78824fe6ca5e11a1bb58f94362ade3bc7a02376015d469c5fd6f81db",
@@ -19,12 +19,12 @@
     "autonomy_api.py": "8ecbb9bd36bd3ad1bc0fa12483da9b62da50fc22153b3ea68d8ecdd0950cc462",
     "config_schema.json": "35b10499a5d715317c3ccdbbcdfb854e2bd1fd72c24ceca2518dfd29a92c6e75",
     "cover.png": "e85868606836fd3e9804323f67c82e38b6c6b47928509e968d33b5aa8e5b122f",
-    "defaults.py": "7a6d6c7874ee4c734b0d0a990e2e5bbf484327dd6332af44ad3da34fcd5a950e",
+    "defaults.py": "9ae901e949ffd204148ce73905a9a565417cbe9b76856d847f73e83a83c3cce5",
     "licenses/previous/LICENSE": "f440d399276dcbd8a845dee6e873a54c1f59ff44b502b45f3bc9352224ed5789",
     "licenses/previous/NOTICE.md": "75599ab2c4b9d9ed6f8aea00bbfc5811ccc746010e38b30c90cdf722978a18f8",
     "logo.png": "7a58fc499a21caf4aab22bdf63dfeb763cee3e8e0f64de08dc8a2350cacf31ee",
     "main.py": "09b4a22c8fdd6e9d2ccbc41461db71ff802a6bc5d0cc5f586f08a1641fb44d3e",
-    "metadata.yaml": "2eeb5f57b30367441784712fd0974f05ef24d3a3185e7ddc3d0c8d41309eebae",
+    "metadata.yaml": "9da5c9b36c185030d9c26020ad7db2be0df562fcdd74ed9dfe8d260133480ddf",
     "models.py": "e576baf4ea12518fa2ffd0a6585cc0821652969a915e5496bd83b50c6a8f1956",
     "requirements.txt": "bb9348c705fb4bf0f781aad6939f0c24ed86932c71438b8ac68d8ca64a8ebf4d",
     "runtime.py": "f6156e7fea6e538d42269ce0b34d713a7c2cbd913bc3c67af36afec0d9c31259",
@@ -76,7 +76,8 @@
   "image_host": "4.30.3",
   "module": "astrbot_plugin_dynamics_world",
   "tested_hosts": [
+    "4.30.3",
     "4.30.5"
   ],
-  "version": "2.6.3"
+  "version": "2.7.0"
 }
